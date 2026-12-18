@@ -1,0 +1,99 @@
+NEAR-DUPLICATE IMAGE REPORT
+===========================
+
+Images scanned: 4646
+Similarity threshold: 10
+Matching pairs: 23
+
+Hash distance: 6
+Image 1: /Users/ananya/Documents/plant_dataset/Bael/leaf/images-17.jpeg
+Image 2: /Users/ananya/Documents/plant_dataset/Bael/leaf/images-56.jpeg
+------------------------------------------------------------
+Hash distance: 6
+Image 1: /Users/ananya/Documents/plant_dataset/Parijatha/flower/170756db14bf216baaf405523b43446f1652ab4d.jpeg
+Image 2: /Users/ananya/Documents/plant_dataset/Parijatha/flower/117d8ebe685c299e12bcea367e97b9ca05c9f522.jpeg
+------------------------------------------------------------
+Hash distance: 6
+Image 1: /Users/ananya/Documents/plant_dataset/ALOEVERA/leaf/011.jpg
+Image 2: /Users/ananya/Documents/plant_dataset/ALOEVERA/leaf/012.jpg
+------------------------------------------------------------
+Hash distance: 6
+Image 1: /Users/ananya/Documents/plant_dataset/ALOEVERA/leaf/137.jpg
+Image 2: /Users/ananya/Documents/plant_dataset/ALOEVERA/leaf/136.jpg
+------------------------------------------------------------
+Hash distance: 8
+Image 1: /Users/ananya/Documents/plant_dataset/ALOEVERA/leaf/162.jpg
+Image 2: /Users/ananya/Documents/plant_dataset/ALOEVERA/leaf/158.jpg
+------------------------------------------------------------
+Hash distance: 8
+Image 1: /Users/ananya/Documents/plant_dataset/ALOEVERA/leaf/162.jpg
+Image 2: /Users/ananya/Documents/plant_dataset/ALOEVERA/leaf/152.jpg
+------------------------------------------------------------
+Hash distance: 8
+Image 1: /Users/ananya/Documents/plant_dataset/ALOEVERA/leaf/112.jpg
+Image 2: /Users/ananya/Documents/plant_dataset/ALOEVERA/leaf/111.jpg
+------------------------------------------------------------
+Hash distance: 8
+Image 1: /Users/ananya/Documents/plant_dataset/ALOEVERA/leaf/123.jpg
+Image 2: /Users/ananya/Documents/plant_dataset/ALOEVERA/leaf/126.jpg
+------------------------------------------------------------
+Hash distance: 8
+Image 1: /Users/ananya/Documents/plant_dataset/Amruthaballi/leaf/486.jpg
+Image 2: /Users/ananya/Documents/plant_dataset/Amruthaballi/leaf/490.jpg
+------------------------------------------------------------
+Hash distance: 8
+Image 1: /Users/ananya/Documents/plant_dataset/Bhrami/roots/Screenshot 2026-12-06 at 1.44.06 PM.png
+Image 2: /Users/ananya/Documents/plant_dataset/Bhrami/roots/Screenshot 2026-12-06 at 1.44.32 PM.png
+------------------------------------------------------------
+Hash distance: 10
+Image 1: /Users/ananya/Documents/plant_dataset/Tulsi/flower/046.jpg
+Image 2: /Users/ananya/Documents/plant_dataset/Tulsi/flower/047.jpg
+------------------------------------------------------------
+Hash distance: 10
+Image 1: /Users/ananya/Documents/plant_dataset/Bael/leaf/images-2.jpeg
+Image 2: /Users/ananya/Documents/plant_dataset/Bael/leaf/Bel_Patra_Plant_2.webp
+------------------------------------------------------------
+Hash distance: 10
+Image 1: /Users/ananya/Documents/plant_dataset/Bael/leaf/images-18.jpeg
+Image 2: /Users/ananya/Documents/plant_dataset/Bael/leaf/Bel_Patra_Plant_2.webp
+------------------------------------------------------------
+Hash distance: 10
+Image 1: /Users/ananya/Documents/plant_dataset/Bael/leaf/images-63.jpeg
+Image 2: /Users/ananya/Documents/plant_dataset/Bael/leaf/images-62.jpeg
+------------------------------------------------------------
+Hash distance: 10
+Image 1: /Users/ananya/Documents/plant_dataset/Arjuna/flower/75926ba99c20c087e0de18c2b851afa62ef8d201.jpeg
+Image 2: /Users/ananya/Documents/plant_dataset/Arjuna/flower/d28134c91ec3fe313cb839c25738fb2ea343bc19.jpeg
+------------------------------------------------------------
+Hash distance: 10
+Image 1: /Users/ananya/Documents/plant_dataset/Shankhpushpi/flower/WhatsApp Image 2026-11-10 at 11.22.59 (38).jpeg
+Image 2: /Users/ananya/Documents/plant_dataset/Shankhpushpi/flower/WhatsApp Image 2026-11-10 at 11.22.59 (37).jpeg
+------------------------------------------------------------
+Hash distance: 10
+Image 1: /Users/ananya/Documents/plant_dataset/Shatavari/flower/images-9.jpeg
+Image 2: /Users/ananya/Documents/plant_dataset/ALOEVERA/leaf/020.jpg
+------------------------------------------------------------
+Hash distance: 10
+Image 1: /Users/ananya/Documents/plant_dataset/ALOEVERA/leaf/160.jpg
+Image 2: /Users/ananya/Documents/plant_dataset/ALOEVERA/leaf/156.jpg
+------------------------------------------------------------
+Hash distance: 10
+Image 1: /Users/ananya/Documents/plant_dataset/ALOEVERA/leaf/158.jpg
+Image 2: /Users/ananya/Documents/plant_dataset/ALOEVERA/leaf/152.jpg
+------------------------------------------------------------
+Hash distance: 10
+Image 1: /Users/ananya/Documents/plant_dataset/ALOEVERA/leaf/212.jpg
+Image 2: /Users/ananya/Documents/plant_dataset/ALOEVERA/leaf/204.jpg
+------------------------------------------------------------
+Hash distance: 10
+Image 1: /Users/ananya/Documents/plant_dataset/ALOEVERA/leaf/119.jpg
+Image 2: /Users/ananya/Documents/plant_dataset/ALOEVERA/leaf/118.jpg
+------------------------------------------------------------
+Hash distance: 10
+Image 1: /Users/ananya/Documents/plant_dataset/ALOEVERA/leaf/022.jpg
+Image 2: /Users/ananya/Documents/plant_dataset/ALOEVERA/leaf/020.jpg
+------------------------------------------------------------
+Hash distance: 10
+Image 1: /Users/ananya/Documents/plant_dataset/Indian Borage/leaf/country-borageindian-boragecoleus-amboinicus-lour-260nw-131736545.jpg.webp
+Image 2: /Users/ananya/Documents/plant_dataset/Indian Borage/leaf/images-16.jpeg
+------------------------------------------------------------

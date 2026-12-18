@@ -1,0 +1,6 @@
+Model,Species Accuracy,Plant-Part Accuracy,Species Macro F1,Plant-Part Macro F1,Species Macro F1 (%),Plant-Part Macro F1 (%)
+Custom CNN,33.19,74.64,0.27,0.29,27.0,28.999999999999996
+Weighted CNN,27.39,73.33,0.22,0.36,22.0,36.0
+ResNet18,72.75,83.62,0.7,0.61,70.0,61.0
+MobileNetV2,78.12,85.51,0.77,0.63,77.0,63.0
+EfficientNet-B0,75.51,83.48,0.75,0.59,75.0,59.0
